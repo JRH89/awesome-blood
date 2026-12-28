@@ -1391,6 +1391,12 @@
       "category": "Resources",
       "url": "https://blood-lang.org/llms.txt",
       "description": "Every public Blood page as Markdown for coding agents, with llms-full.txt combining them into one file."
+    },
+    {
+      "name": "Lancet",
+      "category": "Tooling",
+      "url": "https://github.com/JRH89/lancet",
+      "description": "Incremental mutation testing, interactive TUI explorer and MCP server for Blood, with symbol-level targeting, parallel shadow workers, cone-hash caching and --diff-lines."
     }
   ]
 }
