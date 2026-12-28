@@ -1308,6 +1308,12 @@
       "description": "The official Tree-sitter grammar, with the generated parser."
     },
     {
+      "name": "Vein",
+      "category": "Tooling",
+      "url": "https://github.com/JRH89/vein",
+      "description": "Semantic Git diff and effect-drift auditor for Blood that diffs repositories by definition, flags needs/fails and manifest capability drift, gates breaking API changes in CI, and serves an MCP server. Written in Blood."
+    },
+    {
       "name": "511 Requests in 26 Seconds",
       "category": "Articles",
       "url": "https://simonebova.com/en/writing/how-bad-is-yours",
