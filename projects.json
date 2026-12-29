@@ -1369,7 +1369,7 @@
       "description": "Official instructions and checked examples that teach coding agents to write Blood."
     },
     {
-      "name": "Blood सीखो",
+      "name": "Blood \u0938\u0940\u0916\u094b",
       "category": "Resources",
       "url": "https://github.com/TheAakashSingh/blood-seekho",
       "description": "An unofficial Blood course in Hindi and Hinglish: fifteen tested lessons with JavaScript comparisons, real compiler errors and a rangoli drawn live by Blood."
@@ -1391,6 +1391,13 @@
       "category": "Resources",
       "url": "https://blood-lang.org/llms.txt",
       "description": "Every public Blood page as Markdown for coding agents, with llms-full.txt combining them into one file."
+    },
+    {
+      "name": "bloodbank",
+      "category": "Programs",
+      "subcategory": "Developer Tools",
+      "url": "https://github.com/JRH89/bloodbank",
+      "description": "Zero-recipe CLI tool installer and manager for Blood (cargo install for Blood) with SHA-256 verified release binaries, automatic blood build fallback, curated registry.json, doctor, and an MCP server."
     }
   ]
 }
